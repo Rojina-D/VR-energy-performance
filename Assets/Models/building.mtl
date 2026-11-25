@@ -1,0 +1,11 @@
+newmtl limestone
+Kd 0.80 0.76 0.66
+newmtl glass
+Kd 0.45 0.58 0.72
+Ks 0.6 0.6 0.6
+newmtl roof
+Kd 0.55 0.55 0.58
+newmtl floor
+Kd 0.35 0.35 0.37
+newmtl door
+Kd 0.98 0.78 0.1

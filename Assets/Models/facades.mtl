@@ -1,0 +1,50 @@
+newmtl brick
+Kd 0.62 0.32 0.25
+newmtl limestone
+Kd 0.80 0.76 0.66
+newmtl concrete
+Kd 0.62 0.62 0.60
+newmtl glasswall
+Kd 0.26 0.36 0.46
+newmtl glass
+Kd 0.45 0.60 0.75
+newmtl door
+Kd 0.22 0.15 0.10
+newmtl trim
+Kd 0.74 0.71 0.64
+newmtl base
+Kd 0.45 0.43 0.40
+newmtl awning
+Kd 0.62 0.12 0.12
+newmtl roof
+Kd 0.35 0.35 0.37
+newmtl brick_dark
+Kd 0.45 0.22 0.18
+newmtl terracotta
+Kd 0.76 0.45 0.32
+newmtl sandstone
+Kd 0.78 0.62 0.42
+newmtl cream
+Kd 0.90 0.86 0.72
+newmtl glass_green
+Kd 0.22 0.38 0.34
+newmtl concrete_dark
+Kd 0.40 0.41 0.43
+newmtl concrete_warm
+Kd 0.72 0.68 0.62
+newmtl brick_yellow
+Kd 0.80 0.66 0.35
+newmtl stucco_white
+Kd 0.90 0.89 0.85
+newmtl sage
+Kd 0.58 0.66 0.55
+newmtl brick_orange
+Kd 0.72 0.40 0.22
+newmtl stone_grey
+Kd 0.68 0.68 0.66
+newmtl navy
+Kd 0.20 0.28 0.42
+newmtl teal
+Kd 0.25 0.50 0.50
+newmtl slate
+Kd 0.50 0.54 0.58
