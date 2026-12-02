@@ -3,7 +3,22 @@ guid: 8f4c6153a07134d8c965c64ff3450384
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brick_dark
+    second: {fileID: 2100000, guid: faea64b73e09a41cd9f70d42a1dcee76, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass
+    second: {fileID: 2100000, guid: 034036ad1db734dfd830eafa014852cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trim
+    second: {fileID: 2100000, guid: 190e0310a8721467bada7b62a4c27524, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

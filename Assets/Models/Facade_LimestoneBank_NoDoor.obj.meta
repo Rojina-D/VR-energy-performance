@@ -3,7 +3,22 @@ guid: ecfce79d3faaf4d3f8e7cade944b853a
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cream
+    second: {fileID: 2100000, guid: 3b50b35ba3f0c47559dbc1773f0f55a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass
+    second: {fileID: 2100000, guid: 034036ad1db734dfd830eafa014852cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trim
+    second: {fileID: 2100000, guid: 190e0310a8721467bada7b62a4c27524, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
