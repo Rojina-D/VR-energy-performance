@@ -3,7 +3,27 @@ guid: 28ccf4ddb63f34d9c86fb45c31cd1442
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: awning
+    second: {fileID: 2100000, guid: 9d8a284171f2b47b2b8c8ce977eef14b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass
+    second: {fileID: 2100000, guid: 034036ad1db734dfd830eafa014852cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: teal
+    second: {fileID: 2100000, guid: eb39ccdd5efb6448194018f4628b1d85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trim
+    second: {fileID: 2100000, guid: 190e0310a8721467bada7b62a4c27524, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -3,7 +3,22 @@ guid: 765ac63c0d8664a229635124316c4c36
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass
+    second: {fileID: 2100000, guid: 034036ad1db734dfd830eafa014852cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_green
+    second: {fileID: 2100000, guid: 1c6572644f96447a99c7ed620a91c3ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: roof
+    second: {fileID: 2100000, guid: 3fbe782956dca497788e374c102ef2f0, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
